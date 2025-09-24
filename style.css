@@ -1,0 +1,61 @@
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: black;
+  gap: 30px;
+  padding: 20px;
+}
+
+.pricing-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  text-align: center;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgb(236, 158, 80);
+  transition: 0.3s;
+}
+
+.pricing-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px ;
+}
+
+.pricing-card h2 {
+  color: #396b65;
+  font-size: 24px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.pricing-card button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #13c4ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pricing-card button:hover {
+  background: #45a049;
+}
